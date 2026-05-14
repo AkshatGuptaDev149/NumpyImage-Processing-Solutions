@@ -1,0 +1,2 @@
+-This is the link to the project - https://app.datawars.io/project/2512f685-e084-4bfb-bc91-564483ade4d8?page=1
+- its a practice project for practicing numpy and learning how to edit photos using numpy arrays and stuff
